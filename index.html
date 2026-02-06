@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>InclusiveTech | Inicio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        nav {
+            background-color: #ffffff;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        nav h1 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #1f3c88;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        nav ul li a:hover {
+            color: #1f3c88;
+        }
+
+        .hero {
+            height: 85vh;
+            background-image: url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-card {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 45px;
+            max-width: 520px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .hero-card h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #1f3c88;
+        }
+
+        .hero-card p {
+            font-size: 16px;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .hero-card a {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #1f3c88;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+
+        .section {
+            padding: 60px 15%;
+            text-align: center;
+        }
+
+        .section h3 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #1f3c88;
+        }
+
+        .section p {
+            font-size: 16px;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto 15px;
+        }
+
+        .audio-btn {
+            margin: 10px 0 25px;
+            padding: 8px 20px;
+            background-color: #1f3c88;
+            color: #fff;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 35px;
+            align-items: center;
+        }
+
+        .text {
+            text-align: left;
+        }
+
+        .text h4 {
+            color: #1f3c88;
+            margin-bottom: 8px;
+            font-size: 20px;
+        }
+
+        .text p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 14px;
+        }
+
+        .section img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .contact-form {
+            max-width: 700px;
+            margin: 40px auto 0;
+            text-align: left;
+        }
+
+        .contact-form label {
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        .contact-form button {
+            background-color: #1f3c88;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .contact-info {
+            margin-top: 30px;
+            font-size: 15px;
+        }
+
+        .privacy {
+            text-align: left;
+        }
+
+        footer {
+            background-color: #1f3c88;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h1>InclusiveTech</h1>
+    <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Quiénes somos</a></li>
+        <li><a href="#">Servicios</a></li>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="#">Aviso de privacidad</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-card">
+        <h2>Computadoras personalizadas con impacto social</h2>
+        <p>
+            Diseñamos y ensamblamos computadoras personalizadas mientras
+            generamos oportunidades laborales para personas con discapacidad,
+            promoviendo inclusión y desarrollo social.
+        </p>
+        <a href="#">Conoce nuestro proyecto</a>
+    </div>
+</section>
+
+<section class="section" id="quienes">
+    <h3>Quiénes somos</h3>
+    <button class="audio-btn" onclick="leerTexto('quienes')">🔊 Escuchar contenido</button>
+    <div class="grid">
+        <div class="text">
+            <h4>Nuestra misión</h4>
+            <p>Brindar empleo digno a personas con discapacidad motriz leve o auditiva.</p>
+            <h4>Nuestra visión</h4>
+            <p>Ser una empresa referente en inclusión laboral y tecnología accesible.</p>
+            <h4>Nuestros valores</h4>
+            <p>Inclusión, respeto, accesibilidad y compromiso social.</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Equipo inclusivo">
+    </div>
+</section>
+
+<section class="section" id="servicios">
+    <h3>Servicios y productos</h3>
+    <button class="audio-btn" onclick="leerTexto('servicios')">🔊 Escuchar contenido</button>
+    <div class="grid">
+        <div class="text">
+            <h4>Computadoras personalizadas</h4>
+            <p>Equipos ensamblados según las necesidades del cliente.</p>
+            <h4>Impacto social</h4>
+            <p>Cada compra impulsa la inclusión laboral.</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e" alt="Ensamblaje">
+    </div>
+</section>
+
+<section class="section" id="contacto">
+    <h3>Contacto</h3>
+    <button class="audio-btn" onclick="leerTexto('contacto')">🔊 Escuchar contenido</button>
+
+    <form class="contact-form">
+        <label>Nombre</label>
+        <input type="text" placeholder="Tu nombre">
+
+        <label>Correo electrónico</label>
+        <input type="email" placeholder="correo@ejemplo.com">
+
+        <label>Mensaje</label>
+        <textarea rows="4" placeholder="Escribe tu mensaje"></textarea>
+
+        <label>Agrega tu currículum si buscas empleo</label>
+        <input type="file" accept=".pdf,.doc,.docx">
+
+        <button type="submit">Enviar mensaje</button>
+    </form>
+
+    <div class="contact-info">
+        <p>Email: contacto@inclusivetech.com</p>
+        <p>Teléfono: (81) 1234 5678</p>
+        <p>Monterrey, Nuevo León, México</p>
+    </div>
+</section>
+
+<section class="section privacy" id="privacidad">
+    <h3>Aviso de privacidad</h3>
+    <button class="audio-btn" onclick="leerTexto('privacidad')">🔊 Escuchar contenido</button>
+    <p>
+            InclusiveTech es responsable del uso y protección de los datos personales
+            proporcionados a través de este sitio web.
+        </p>
+        <p>
+            La información recabada será utilizada únicamente para fines de contacto,
+            atención a solicitudes y mejora de nuestros servicios, respetando en todo
+            momento la confidencialidad de los datos.
+        </p>
+        <p>
+            No compartimos información personal con terceros sin consentimiento previo,
+            salvo en los casos previstos por la ley.
+        </p>
+        <p>
+            Al utilizar este sitio, el usuario acepta los términos establecidos en el
+            presente aviso de privacidad.
+        </p>
+</section>
+
+<footer>
+    © 2026 InclusiveTech | Modelo de negocio inclusivo
+</footer>
+
+<script>
+    function leerTexto(id) {
+        const texto = document.getElementById(id).innerText;
+        const voz = new SpeechSynthesisUtterance(texto);
+        voz.lang = "es-MX";
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.speak(voz);
+    }
+</script>
+
+</body>
+</html>
